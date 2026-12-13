@@ -1,0 +1,7 @@
+{
+  "skillOverrides": {
+    "add-language-rules": "off",
+    "database-migration": "off",
+    "feature-development": "off"
+  }
+}
